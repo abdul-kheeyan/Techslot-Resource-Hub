@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="20" x2="1090" y2="665" gradientUnits="userSpaceOnUse"><stop stop-color="#28204B"/><stop offset=".52" stop-color="#1B2037"/><stop offset="1" stop-color="#101721"/></linearGradient>
+    <linearGradient id="screen" x1="278" y1="134" x2="909" y2="503" gradientUnits="userSpaceOnUse"><stop stop-color="#272642"/><stop offset="1" stop-color="#151C29"/></linearGradient>
+    <linearGradient id="accent" x1="355" y1="250" x2="831" y2="474" gradientUnits="userSpaceOnUse"><stop stop-color="#A993FF"/><stop offset=".52" stop-color="#72DCCB"/><stop offset="1" stop-color="#F2B6D7"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <circle cx="936" cy="139" r="177" fill="#A18BFF" fill-opacity=".09"/><circle cx="184" cy="570" r="200" fill="#62DCC7" fill-opacity=".08"/>
+  <rect x="194" y="115" width="812" height="437" rx="28" fill="#0F121B" stroke="#766AA7" stroke-width="2"/>
+  <rect x="211" y="132" width="778" height="403" rx="19" fill="url(#screen)"/>
+  <path d="M211 188h778" stroke="#3B3B50" stroke-width="2"/>
+  <circle cx="249" cy="160" r="7" fill="#F487A6"/><circle cx="275" cy="160" r="7" fill="#F2CB7A"/><circle cx="301" cy="160" r="7" fill="#65D9BE"/>
+  <rect x="248" y="219" width="325" height="266" rx="15" fill="#171B29" stroke="#34364B"/>
+  <path d="m316 304-36 32 36 32m102-64 36 32-36 32m-28 15 26-95" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <rect x="604" y="222" width="337" height="161" rx="16" fill="#171B29" stroke="#34364B"/>
+  <rect x="630" y="249" width="73" height="28" rx="8" fill="#413765"/><text x="646" y="268" fill="#D6CBFF" font-family="Arial,sans-serif" font-size="12" font-weight="700">HTML</text>
+  <rect x="716" y="249" width="64" height="28" rx="8" fill="#24514D"/><text x="732" y="268" fill="#9DEBDD" font-family="Arial,sans-serif" font-size="12" font-weight="700">CSS</text>
+  <rect x="793" y="249" width="66" height="28" rx="8" fill="#57442D"/><text x="807" y="268" fill="#F4D498" font-family="Arial,sans-serif" font-size="12" font-weight="700">JS</text>
+  <path d="M633 306h249m-249 24h195" stroke="#85869B" stroke-linecap="round" stroke-width="7"/>
+  <rect x="604" y="405" width="337" height="80" rx="15" fill="#171B29" stroke="#34364B"/>
+  <path d="M632 447h185m-185 18h111" stroke="#67DCC8" stroke-linecap="round" stroke-width="7"/>
+  <text x="80" y="94" fill="#C5B9FF" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">DESIGN • CODE • SHIP</text>
+  <text x="80" y="615" fill="#F3F0FF" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="2">FRONTEND WEB DEVELOPMENT</text>
+  <path d="M80 635h255" stroke="#6FE0CE" stroke-linecap="round" stroke-width="4"/>
+</svg>

@@ -17,6 +17,8 @@ export default function Header() {
         </button>
         <nav className={open ? "main-nav open" : "main-nav"}>
           <NavLink to="/resources" onClick={closeMenu}>Explore</NavLink>
+          <NavLink to="/roadmaps" onClick={closeMenu}>Roadmaps</NavLink>
+          <a href="/#about" onClick={closeMenu}>About</a>
           <a href="https://www.instagram.com/techslot_dev/" target="_blank" rel="noreferrer" onClick={closeMenu}>Instagram <ArrowUpRight size={14} /></a>
           <Link className="nav-cta" to="/resources" onClick={closeMenu}>Browse resources <ArrowUpRight size={15} /></Link>
         </nav>

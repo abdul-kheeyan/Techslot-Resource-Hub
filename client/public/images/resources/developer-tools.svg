@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="0" x2="1050" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#182D37"/><stop offset=".53" stop-color="#1D2133"/><stop offset="1" stop-color="#11151F"/></linearGradient>
+    <linearGradient id="screen" x1="270" y1="160" x2="920" y2="505" gradientUnits="userSpaceOnUse"><stop stop-color="#263747"/><stop offset="1" stop-color="#161C2A"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <circle cx="925" cy="145" r="160" fill="#5DDDC3" fill-opacity=".08"/><circle cx="230" cy="540" r="210" fill="#9A83FF" fill-opacity=".08"/>
+  <rect x="193" y="127" width="814" height="426" rx="27" fill="#11151E" stroke="#637584" stroke-width="2"/>
+  <rect x="210" y="144" width="780" height="382" rx="18" fill="url(#screen)"/>
+  <path d="M210 197h780" stroke="#3B4653" stroke-width="2"/>
+  <circle cx="247" cy="171" r="7" fill="#F2859A"/><circle cx="272" cy="171" r="7" fill="#EDC775"/><circle cx="297" cy="171" r="7" fill="#66D9B9"/>
+  <rect x="244" y="226" width="177" height="265" rx="12" fill="#141B27" stroke="#374957"/>
+  <text x="265" y="263" fill="#79DCC5" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">WORKSPACE</text>
+  <path d="M268 292h104m-104 34h126m-126 34h92m-92 34h116m-116 34h83" stroke="#8794A5" stroke-linecap="round" stroke-opacity=".72" stroke-width="7"/>
+  <rect x="450" y="226" width="507" height="265" rx="12" fill="#141B27" stroke="#374957"/>
+  <text x="482" y="278" fill="#6BDECA" font-family="monospace" font-size="19">const</text><text x="548" y="278" fill="#D4D8E9" font-family="monospace" font-size="19">ship = () =&gt; {</text>
+  <text x="512" y="321" fill="#B498FF" font-family="monospace" font-size="19">return</text><text x="589" y="321" fill="#E6D38A" font-family="monospace" font-size="19"> "great ideas";</text>
+  <text x="482" y="364" fill="#D4D8E9" font-family="monospace" font-size="19">};</text>
+  <rect x="482" y="403" width="252" height="47" rx="12" fill="#293D46" stroke="#43746E"/>
+  <circle cx="506" cy="426" r="6" fill="#68DFC2"/>
+  <text x="525" y="431" fill="#A8DCD0" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">ALL CHECKS PASSED</text>
+  <text x="78" y="98" fill="#A7DCD1" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">TOOLS FOR THE CRAFT</text>
+  <text x="78" y="615" fill="#EEF3F4" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="3">DEVELOPER TOOLKIT</text>
+  <path d="M78 633h230" stroke="#A58BFF" stroke-linecap="round" stroke-width="4"/>
+</svg>

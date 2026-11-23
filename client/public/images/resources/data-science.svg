@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="0" x2="1100" y2="675" gradientUnits="userSpaceOnUse"><stop stop-color="#15343A"/><stop offset=".55" stop-color="#16283A"/><stop offset="1" stop-color="#111522"/></linearGradient>
+    <linearGradient id="bars" x1="340" y1="190" x2="920" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#6BE2C7"/><stop offset=".52" stop-color="#8C9BFF"/><stop offset="1" stop-color="#F3C779"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 270 -470 0 630 335)" gradientUnits="userSpaceOnUse"><stop stop-color="#46D6BD" stop-opacity=".15"/><stop offset="1" stop-color="#46D6BD" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/><path fill="url(#glow)" d="M0 0h1200v675H0z"/>
+  <g opacity=".18" stroke="#9BCBC7"><path d="M142 166h916M142 236h916M142 306h916M142 376h916M142 446h916M142 516h916"/><path d="M212 132v418M332 132v418M452 132v418M572 132v418M692 132v418M812 132v418M932 132v418"/></g>
+  <path d="M188 501h826M218 501V177" stroke="#9AB9B7" stroke-opacity=".7" stroke-width="3"/>
+  <rect x="286" y="391" width="78" height="110" rx="14" fill="#5AD3BC"/>
+  <rect x="406" y="331" width="78" height="170" rx="14" fill="#6FD8C8"/>
+  <rect x="526" y="274" width="78" height="227" rx="14" fill="#8A9BF7"/>
+  <rect x="646" y="224" width="78" height="277" rx="14" fill="#AE8BF0"/>
+  <rect x="766" y="176" width="78" height="325" rx="14" fill="#E59CC8"/>
+  <path d="m246 353 147-45 133 20 154-97 142 18 115-93" stroke="#F3D28C" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <g fill="#152532" stroke="#F3D28C" stroke-width="5"><circle cx="246" cy="353" r="10"/><circle cx="393" cy="308" r="10"/><circle cx="526" cy="328" r="10"/><circle cx="680" cy="231" r="10"/><circle cx="822" cy="249" r="10"/><circle cx="937" cy="156" r="10"/></g>
+  <rect x="825" y="344" width="207" height="114" rx="18" fill="#1C2A38" stroke="#607D88" stroke-width="2"/>
+  <path d="M854 415c23-38 42-38 64 0 22 38 42 38 65 0 17-28 31-31 50-7" stroke="#64D7C5" stroke-linecap="round" stroke-width="6"/>
+  <text x="80" y="86" fill="#A5D7CE" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">FIND THE SIGNAL</text>
+  <text x="80" y="607" fill="#F0F6F5" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="2">DATA SCIENCE</text>
+  <circle cx="1080" cy="102" r="24" stroke="#F0C982" stroke-opacity=".7" stroke-width="2"/><circle cx="1080" cy="102" r="6" fill="#F0C982"/>
+</svg>

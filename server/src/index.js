@@ -353,9 +353,19 @@ const curatedResources = [
   },
 ];
 
+const resourceArtworkByCategory = {
+  "web-development": "/images/resources/web-development.svg",
+  "ai-machine-learning": "/images/resources/ai-machine-learning.svg",
+  "data-science": "/images/resources/data-science.svg",
+  "dsa-resources": "/images/resources/dsa-resources.svg",
+  "developer-tools": "/images/resources/developer-tools.svg",
+  "cheat-sheets": "/images/resources/cheat-sheets.svg",
+};
+
 await Promise.all(curatedResources.map(async (resource) => {
   const category = categoryBySlug[resource.category];
   if (!category) return;
+  const thumbnail = resourceArtworkByCategory[resource.category] || "";
   await Resource.updateOne(
     { slug: resource.slug },
     {
@@ -366,6 +376,7 @@ await Promise.all(curatedResources.map(async (resource) => {
         description: resource.description,
         category: category._id,
         type: resource.type,
+        thumbnail,
         externalUrl: resource.externalUrl,
         featured: resource.featured === true,
         published: true,
@@ -373,6 +384,12 @@ await Promise.all(curatedResources.map(async (resource) => {
     },
     { upsert: true },
   );
+  if (thumbnail) {
+    await Resource.updateOne(
+      { slug: resource.slug, $or: [{ thumbnail: "" }, { thumbnail: { $exists: false } }] },
+      { $set: { thumbnail } },
+    );
+  }
 }));
 
 const reactComponentsCategory = await Category.findOneAndUpdate(

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="76" y1="0" x2="1125" y2="675" gradientUnits="userSpaceOnUse"><stop stop-color="#342044"/><stop offset=".5" stop-color="#20233F"/><stop offset="1" stop-color="#111722"/></linearGradient>
+    <linearGradient id="path" x1="278" y1="215" x2="924" y2="463" gradientUnits="userSpaceOnUse"><stop stop-color="#F2BD79"/><stop offset=".5" stop-color="#A28BFF"/><stop offset="1" stop-color="#65E0CC"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 257 -431 0 600 333)" gradientUnits="userSpaceOnUse"><stop stop-color="#8D77F0" stop-opacity=".2"/><stop offset="1" stop-color="#8D77F0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/><path fill="url(#glow)" d="M0 0h1200v675H0z"/>
+  <path d="M227 363c119 0 136-128 259-128s141 147 260 147 125-103 228-103" stroke="url(#path)" stroke-linecap="round" stroke-width="6" stroke-dasharray="4 11"/>
+  <g>
+    <circle cx="227" cy="363" r="52" fill="#211D32" stroke="#F0BE7F" stroke-width="3"/><circle cx="227" cy="363" r="31" fill="#3D3044"/><text x="206" y="369" fill="#FFE6BD" font-family="Arial,sans-serif" font-size="16" font-weight="700">PY</text>
+    <circle cx="486" cy="235" r="52" fill="#211D32" stroke="#B29BFF" stroke-width="3"/><path d="M468 235h36m-18-18v36" stroke="#DED4FF" stroke-linecap="round" stroke-width="5"/>
+    <circle cx="746" cy="382" r="52" fill="#211D32" stroke="#A58FFF" stroke-width="3"/><path d="M724 391c9-22 18-22 27 0 9 22 17 22 27 0" stroke="#D8D0FF" stroke-linecap="round" stroke-width="4"/>
+    <circle cx="974" cy="279" r="52" fill="#211D32" stroke="#68E0CE" stroke-width="3"/>
+    <g fill="#1D2935" stroke="#68E0CE" stroke-width="3"><circle cx="974" cy="262" r="8"/><circle cx="957" cy="291" r="8"/><circle cx="991" cy="291" r="8"/></g>
+    <path d="m974 270-13 14m26 0-13-14" stroke="#68E0CE" stroke-width="3"/>
+  </g>
+  <g fill="#EDE9FF" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">
+    <text x="187" y="448">PYTHON</text><text x="447" y="322">DATA</text><text x="697" y="467">MODELS</text><text x="923" y="365">LLMs</text>
+  </g>
+  <rect x="375" y="500" width="450" height="47" rx="23" fill="#171A2A" stroke="#514873"/>
+  <text x="413" y="529" fill="#C7BDF4" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">LEARN → EXPERIMENT → EVALUATE</text>
+  <text x="80" y="94" fill="#D2C7FF" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">FROM DATA TO INTELLIGENCE</text>
+  <text x="80" y="615" fill="#F4F0FF" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="2">AI &amp; MACHINE LEARNING</text>
+  <path d="M80 635h274" stroke="#67DECF" stroke-linecap="round" stroke-width="4"/>
+</svg>

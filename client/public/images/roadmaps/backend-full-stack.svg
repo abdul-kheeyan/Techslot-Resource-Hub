@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="82" y1="18" x2="1114" y2="660" gradientUnits="userSpaceOnUse"><stop stop-color="#13363D"/><stop offset=".52" stop-color="#1B2939"/><stop offset="1" stop-color="#111722"/></linearGradient>
+    <linearGradient id="edge" x1="311" y1="174" x2="891" y2="512" gradientUnits="userSpaceOnUse"><stop stop-color="#65E0C7"/><stop offset=".52" stop-color="#8D9EFF"/><stop offset="1" stop-color="#F2C577"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <circle cx="976" cy="161" r="185" fill="#65E0C7" fill-opacity=".07"/><circle cx="201" cy="552" r="198" fill="#8B91FF" fill-opacity=".08"/>
+  <g stroke="url(#edge)" stroke-linecap="round" stroke-width="5">
+    <path d="M431 215h337M431 335h337M431 455h337M600 215v120m0 0v120"/>
+    <path d="M355 335h76m337 0h76"/>
+  </g>
+  <rect x="146" y="274" width="208" height="122" rx="20" fill="#16212E" stroke="#63DCC5" stroke-width="3"/>
+  <circle cx="181" cy="310" r="5" fill="#F287A2"/><circle cx="199" cy="310" r="5" fill="#EDC775"/><circle cx="217" cy="310" r="5" fill="#67DBBD"/>
+  <path d="M178 347h130m-130 19h88" stroke="#93A7B3" stroke-linecap="round" stroke-width="7"/>
+  <g>
+    <rect x="431" y="166" width="337" height="98" rx="19" fill="#17212E" stroke="#66827F" stroke-width="2"/>
+    <rect x="431" y="286" width="337" height="98" rx="19" fill="#17212E" stroke="#68759C" stroke-width="2"/>
+    <rect x="431" y="406" width="337" height="98" rx="19" fill="#17212E" stroke="#967D56" stroke-width="2"/>
+    <text x="471" y="207" fill="#77E1CC" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">01 / API SERVER</text><text x="471" y="238" fill="#EFF3F2" font-family="monospace" font-size="17">GET  /api/resources</text>
+    <text x="471" y="327" fill="#B3BCFF" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">02 / BUSINESS LOGIC</text><path d="M471 350h231" stroke="#A8B1C4" stroke-linecap="round" stroke-width="7"/>
+    <text x="471" y="447" fill="#F0CE8E" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">03 / DATABASE</text><path d="M471 472h185" stroke="#A8B1C4" stroke-linecap="round" stroke-width="7"/>
+  </g>
+  <ellipse cx="898" cy="291" rx="77" ry="27" fill="#1C2834" stroke="#74DAC7" stroke-width="3"/>
+  <path d="M821 291v116c0 15 34 27 77 27s77-12 77-27V291m-154 58c0 15 34 27 77 27s77-12 77-27" stroke="#74DAC7" stroke-width="3"/>
+  <path d="M835 305c14 8 37 13 63 13s49-5 63-13" stroke="#74DAC7" stroke-opacity=".5" stroke-width="2"/>
+  <text x="821" y="480" fill="#B8C2CE" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">DATA STORE</text>
+  <text x="78" y="94" fill="#A7E0D3" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">CONNECT THE SYSTEMS</text>
+  <text x="78" y="615" fill="#F1F4F4" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="2">BACKEND &amp; FULL-STACK</text>
+  <path d="M78 635h244" stroke="#8F9DFF" stroke-linecap="round" stroke-width="4"/>
+</svg>

@@ -20,6 +20,7 @@ On startup, the server seeds the curated categories and published free learning 
 
 - Public resources are only visible after publishing; latest, popular, and featured endpoints return published items.
 - Resource lists support `q`, `category`, `type`, `page`, and `limit`; sorting is newest first.
+- The public `/roadmaps` page provides guided frontend, backend/full-stack, and AI/ML learning paths with locally hosted illustrations and links to free learning materials.
 - Admin routes use a separate admin-role JWT. Ordinary user registration always creates a `user` role.
 - `REQUIRE_LOGIN_FOR_DOWNLOADS` defaults to `false`. The admin dashboard can also enable the persisted site setting; the server enforces it for download requests.
 - Uploads accept images, PDFs, and ZIP/binary files up to 25 MB and are stored in MongoDB GridFS.

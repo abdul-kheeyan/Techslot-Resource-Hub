@@ -1,14 +1,22 @@
 import { useEffect, useState } from "react";
-import { ArrowDown, ArrowRight, ArrowUpRight, Boxes, Braces, Code2, FileText, WandSparkles } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, Boxes, Brain, Braces, Code2, Database, FileText, GitBranch, PanelsTopLeft, WandSparkles } from "lucide-react";
 import { Link } from "react-router-dom";
 import api from "../api.js";
 import ResourceGrid from "../components/ResourceGrid.jsx";
+import { learningPaths } from "../data/learningPaths.js";
 
 const categoryIcons = {
   "pdfs-notes": FileText,
+  "web-development": Code2,
+  "ai-machine-learning": Brain,
+  "data-science": Database,
+  "dsa-resources": GitBranch,
   "react-components": Braces,
+  "ui-components": PanelsTopLeft,
   "ai-prompts": WandSparkles,
   "developer-tools": Boxes,
+  "templates": PanelsTopLeft,
+  "cheat-sheets": BookOpen,
 };
 
 export default function Home() {
@@ -64,6 +72,29 @@ export default function Home() {
             return <Link className="category-tile" key={category._id} to={`/resources?category=${category._id}`}><span className="category-number">{String(index + 1).padStart(2, "0")}</span><span className="category-icon"><Icon size={21} /></span><span className="category-name">{category.name}</span><ArrowUpRight className="category-arrow" size={17} /></Link>;
           })}</div>
         </div>
+      </section>
+
+      <section className="section-wrap learning-section">
+        <div className="section-heading"><div><span className="eyebrow">A clear next step</span><h2>Learn with a roadmap<span className="accent">.</span></h2></div><Link className="arrow-link" to="/roadmaps">Explore all paths <ArrowRight size={16} /></Link></div>
+        <p className="learning-intro">Follow a practical sequence of free learning materials, from core concepts to hands-on projects.</p>
+        <div className="learning-path-grid">
+          {learningPaths.map((path) => (
+            <Link className="learning-path-card" to="/roadmaps" key={path.slug}>
+              <div className="learning-path-image"><img src={path.image} alt="" loading="lazy" /></div>
+              <div className="learning-path-content"><span>{path.level}</span><h3>{path.title}</h3><p>{path.summary}</p><strong>{path.steps.length} guided steps <ArrowUpRight size={14} /></strong></div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="about-studio" id="about">
+        <div className="about-studio-copy">
+          <span className="eyebrow">About TECHSLOT</span>
+          <h2>A web studio for ambitious builders<span className="accent">.</span></h2>
+          <p>TECHSLOT is my web studio, creating professional websites and web experiences for startups and businesses. This resource hub is one place to discover useful tools and learning resources for your next idea.</p>
+          <a className="button primary" href="https://techslot.vercel.app/" target="_blank" rel="noreferrer">Visit the TECHSLOT studio <ArrowUpRight size={16} /></a>
+        </div>
+        <div className="about-studio-note"><Code2 size={21} /><span>Web design & development</span><strong>From first idea<br />to launch.</strong></div>
       </section>
 
       {featured.length > 0 && <section className="section-wrap featured-section"><div className="section-heading"><div><span className="eyebrow">Worth a closer look</span><h2>Hand-picked<span className="accent">.</span></h2></div></div><ResourceGrid resources={featured} /></section>}

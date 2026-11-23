@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="95" y1="20" x2="1080" y2="660" gradientUnits="userSpaceOnUse"><stop stop-color="#38243F"/><stop offset=".5" stop-color="#24223B"/><stop offset="1" stop-color="#111722"/></linearGradient>
+    <linearGradient id="paper" x1="363" y1="148" x2="826" y2="527" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF1D1"/><stop offset="1" stop-color="#D6D7FF"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <circle cx="966" cy="154" r="165" fill="#F0BA79" fill-opacity=".08"/><circle cx="216" cy="530" r="185" fill="#8F7FFF" fill-opacity=".1"/>
+  <rect x="383" y="172" width="454" height="358" rx="23" transform="rotate(8 383 172)" fill="#8B73D7" fill-opacity=".35"/>
+  <rect x="352" y="151" width="454" height="358" rx="23" transform="rotate(-7 352 151)" fill="#F4D6AE"/>
+  <rect x="393" y="155" width="454" height="358" rx="23" fill="url(#paper)"/>
+  <path d="M433 210h217" stroke="#8979D1" stroke-width="5" stroke-linecap="round"/>
+  <text x="433" y="249" fill="#282743" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="2">QUICK REFERENCE</text>
+  <rect x="433" y="271" width="170" height="30" rx="9" fill="#DED9FF"/>
+  <text x="450" y="292" fill="#5E51A2" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">THE ESSENTIALS</text>
+  <g stroke-linecap="round" stroke-width="8">
+    <path d="M435 338h256" stroke="#74758C"/><path d="M435 367h190" stroke="#9B8CE0"/>
+    <path d="M435 396h228" stroke="#74758C"/><path d="M435 425h151" stroke="#6DCBB9"/>
+    <path d="M435 454h205" stroke="#74758C"/>
+  </g>
+  <circle cx="738" cy="286" r="34" fill="#E3DFFF"/><path d="m725 287 9 9 19-21" stroke="#7463C3" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <text x="78" y="98" fill="#D7C7FF" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">LESS SEARCHING. MORE BUILDING.</text>
+  <text x="78" y="615" fill="#F6F1FF" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="3">QUICK REFERENCE</text>
+  <path d="M78 633h224" stroke="#F1C17F" stroke-linecap="round" stroke-width="4"/>
+</svg>
