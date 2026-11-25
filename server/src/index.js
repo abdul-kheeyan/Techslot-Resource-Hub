@@ -401,6 +401,10 @@ const glassFolderCode = await readFile(
   new URL("../../client/src/components/ui/glass-folder-cards.tsx", import.meta.url),
   "utf8",
 );
+const eliasHeroCode = await readFile(
+  new URL("../../client/src/components/ui/elias-author-hero.tsx", import.meta.url),
+  "utf8",
+);
 await Resource.updateOne(
   { slug: "glass-folder-cards" },
   {
@@ -413,6 +417,24 @@ await Resource.updateOne(
       type: "Component",
       thumbnail: "/images/glass-folder-cards.png",
       componentCode: glassFolderCode,
+      featured: true,
+      published: true,
+    },
+  },
+  { upsert: true },
+);
+await Resource.updateOne(
+  { slug: "elias-author-hero" },
+  {
+    $setOnInsert: {
+      title: "Elias Author Hero",
+      slug: "elias-author-hero",
+      shortDescription: "Editorial author hero with animated typography, book carousel, portrait parallax, and a self-writing letter.",
+      description: "A polished React and TypeScript hero inspired by an editorial author portfolio. It includes responsive navigation, layered motion, an interactive book card, cursor spotlight effects, and a letter animation. Uses motion/react and lucide-react.",
+      category: reactComponentsCategory._id,
+      type: "Component",
+      thumbnail: "/images/elias-author-hero.png",
+      componentCode: eliasHeroCode,
       featured: true,
       published: true,
     },
