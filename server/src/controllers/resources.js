@@ -67,6 +67,7 @@ function streamGridFile(file, res, { attachment = false } = {}) {
     res.setHeader("Content-Disposition", `attachment; filename*=UTF-8''${encodeURIComponent(file.filename || "resource")}`);
   } else {
     res.setHeader("Cache-Control", "public, max-age=86400");
+    res.setHeader("Cross-Origin-Resource-Policy", "cross-origin");
   }
   const stream = downloadFile(file._id);
   stream.once("error", (error) => {
